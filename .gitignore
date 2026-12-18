@@ -1,0 +1,8 @@
+node_modules/
+dist/
+raw-images/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
